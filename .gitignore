@@ -1,0 +1,46 @@
+# Gradle / Kotlin
+.gradle/
+build/
+out/
+**/build/
+local.properties
+
+# IDE
+.idea/
+*.iml
+.vscode/
+.fleet/
+
+# Kotlin/Native
+*.klib
+kotlin-js-store/
+
+# Android
+*.apk
+*.aab
+*.aar
+*.dex
+captures/
+.cxx/
+
+# iOS / Xcode
+xcuserdata/
+*.xcuserstate
+DerivedData/
+**/*.xcodeproj/xcuserdata/
+**/*.xcworkspace/xcuserdata/
+Pods/
+Carthage/
+.swiftpm/
+
+# Output artifacts (shipped as ticket attachments)
+build/output/
+*.ipa
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs / tmp
+*.log
+*.tmp
